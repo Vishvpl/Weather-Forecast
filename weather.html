@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-blue-100 to-blue-50 min-h-screen flex flex-col items-center py-10 font-sans">
+
+  <h1 class="text-4xl font-bold text-gray-800 mb-8">🌤 Weather Forecast</h1>
+
+  <div class="flex items-center justify-center mb-8 w-full max-w-md">
+    <input 
+      type="text" 
+      placeholder="Enter city name..." 
+      class="w-3/4 px-4 py-2 rounded-l-xl border border-gray-300 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+    >
+    <button class="bg-blue-500 text-white px-4 py-2 rounded-r-xl hover:bg-blue-600 transition">
+      Search
+    </button>
+  </div>
+
+  <div class="bg-white rounded-3xl shadow-lg p-6 w-80 text-center mb-10 border border-gray-100">
+    <h2 class="text-2xl font-semibold text-gray-800 mb-1">Kharar, Punjab</h2>
+    <p class="text-gray-500 mb-4">Friday, September 25, 2025</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" alt="Weather Icon" class="w-24 h-24 mx-auto mb-4">
+    <h3 class="text-5xl font-bold text-blue-600 mb-1">28°C</h3>
+    <p class="text-lg text-gray-600 capitalize mb-4">Partly Cloudy</p>
+
+    <div class="grid grid-cols-3 gap-3 text-sm text-gray-700">
+      <div class="bg-blue-50 rounded-lg p-2">
+        <p>Humidity</p>
+        <p class="font-semibold">62%</p>
+      </div>
+      <div class="bg-blue-50 rounded-lg p-2">
+        <p>Wind</p>
+        <p class="font-semibold">15 km/h</p>
+      </div>
+      <div class="bg-blue-50 rounded-lg p-2">
+        <p>Pressure</p>
+        <p class="font-semibold">1014 hPa</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w-full max-w-5xl px-6">
+    <h2 class="text-2xl font-semibold text-gray-800 mb-4 text-center">📅 Previous 5 Days</h2>
+    
+    <div class="flex flex-wrap justify-center gap-6">
+      
+      <div class="bg-white rounded-2xl shadow-md p-4 w-40 text-center border border-gray-100 hover:shadow-lg transition">
+        <p class="font-medium text-gray-700 mb-1">Thu</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" class="w-12 h-12 mx-auto mb-2">
+        <p class="text-blue-600 font-bold text-xl">27°C</p>
+        <p class="text-gray-500 text-sm">Sunny</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-4 w-40 text-center border border-gray-100 hover:shadow-lg transition">
+        <p class="font-medium text-gray-700 mb-1">Wed</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163624.png" class="w-12 h-12 mx-auto mb-2">
+        <p class="text-blue-600 font-bold text-xl">26°C</p>
+        <p class="text-gray-500 text-sm">Cloudy</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-4 w-40 text-center border border-gray-100 hover:shadow-lg transition">
+        <p class="font-medium text-gray-700 mb-1">Tue</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163660.png" class="w-12 h-12 mx-auto mb-2">
+        <p class="text-blue-600 font-bold text-xl">25°C</p>
+        <p class="text-gray-500 text-sm">Rainy</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-4 w-40 text-center border border-gray-100 hover:shadow-lg transition">
+        <p class="font-medium text-gray-700 mb-1">Mon</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163663.png" class="w-12 h-12 mx-auto mb-2">
+        <p class="text-blue-600 font-bold text-xl">29°C</p>
+        <p class="text-gray-500 text-sm">Clear Sky</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-4 w-40 text-center border border-gray-100 hover:shadow-lg transition">
+        <p class="font-medium text-gray-700 mb-1">Sun</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163657.png" class="w-12 h-12 mx-auto mb-2">
+        <p class="text-blue-600 font-bold text-xl">30°C</p>
+        <p class="text-gray-500 text-sm">Sunny</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
